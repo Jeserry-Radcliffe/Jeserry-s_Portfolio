@@ -37,7 +37,7 @@ nav {
   padding: 0 20px;
   margin: 10px auto;
 
-  width: 80%;
+  width: 90%;
   height: 60px;
   position: fixed;
   top: 2%;
@@ -67,6 +67,7 @@ nav {
   opacity: 1; /* fade in */
   visibility: visible; /* allow interactions */
   pointer-events: auto;
+  width: 100%;
 }
 .nav-links a {
   text-transform: uppercase;
