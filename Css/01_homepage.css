@@ -1,6 +1,7 @@
 .banner {
   max-width: 100%;
-  min-height: 30vh;
+  /* max-height: vh; */
+  height: 100%;
   background-image: linear-gradient(
       rgba(15, 15, 16, 0.788),
       rgba(17, 17, 18, 0.583)
@@ -8,7 +9,7 @@
     url("../resources/header-background.jpg");
   background-position: center;
   background-size: no-repeat;
-  background-size: 100%;
+  background-size: 150%;
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
 
   display: flex;
@@ -21,6 +22,7 @@
 .banner h1 {
   font-family: "Kay Pho Du", serif;
   margin: 80px 0 0;
+  padding:  40px 0 0 0;
 }
 .banner-links {
   display: flex;
@@ -30,6 +32,7 @@
   font-weight: 400;
 
   margin: 10px 0 0 0;
+  padding: 0 0 30px 0;
   text-align: center;
   transition: none;
 }
